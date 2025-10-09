@@ -24,7 +24,7 @@ This was the **provided mockup** for the challenge — the inspiration behind th
 ### 🔹 Final Output  
 Here’s the **final version I built** from scratch using HTML & CSS.  
 It features a **dark futuristic interface**, interactive **NFT auction cards**, and animated hover effects for a professional web feel.  
-![Demo](./images/demo.gif)
+<img src="./images/demo.gif" alt="Demo" height="300px">
 
 > 🖌️ The design successfully replicates the given reference while adding smooth transitions, clean spacing, and an enhanced visual hierarchy for a modern NFT experience.
 
