@@ -1,43 +1,37 @@
 # 🚀 Daily Challenge 3 - Sheryians Coding School  
 
-## 🧠 Challenge Overview
-This project was created as part of **Daily Challenge 2** under **Cohort 2.0**.  
-The task was to recreate a **modern, minimalist webpage** inspired by the **NOTHING PHONE (1)** using only **HTML** and **CSS**.
-
-## 🌐 Project Preview
-A visually minimal and tech-themed webpage featuring:
-- Clean **black-and-white** layout  
-- **Custom typography** embedded using `@font-face`  
-- **Angled phone images** for a modern touch  
-- **Simple white line accents** for visual structure  
-- Centered and balanced design reflecting the Nothing brand style
-
-## 🖼️ Image Comparison
-Two images were used to show the design process and results:
-
-| Image | Description |
-|--------|--------------|
-| ![Original](./images/original.png) | **original.png** — the reference image taken as the base inspiration. |
-| ![Mine](./images/mine.png) | **mine.png** — my recreated version built completely with HTML and CSS. |
+A creative and responsive **NFT Auction Landing Page** designed for **Cohort 2.0 Daily Challenge (Task 3)**.  
+It highlights trending NFT auctions, sleek card layouts, and a futuristic dark-themed design built using **HTML & CSS** only.
 
 
-## ✨ Features  
-| Feature | Description |
-|----------|-------------|
-| **Custom Font Integration** | Used unique fonts to replicate the Nothing brand aesthetic |
-| **Responsive Layout** | Maintains alignment and design across different screen sizes |
-| **Modern Design** | Achieves a clean, futuristic look using minimal elements |
-| **Image Positioning** | Perfectly angled device visuals for dynamic composition |
-| **Visual Line Accent** | Thin white lines to create separation and highlight key areas |
+## ✨ Features
+
+| 🌟 Feature | 💡 Description |
+|:-----------|:----------------|
+| 🎭 Modern Dark Theme | Sleek black interface with neon-style highlights for a premium NFT look |
+| 🖼️ NFT Cards | Trendy cards with live countdown timers and Ethereum bid details |
+| 🧩 Clip-Path Design | Custom polygon shapes for image framing to create a unique effect |
+| 💫 Hover Animations | Smooth scaling and transition effects for an interactive feel |
+| 📱 Responsive Layout | Adjusts perfectly to any screen size, from desktop to mobile |
+| 🧠 Clean Navigation | Well-structured top navigation with wallet connect and discover options |
+
+## 🖼️ Preview
+
+### 🔹 Original Design Reference  
+This was the **provided mockup** for the challenge — the inspiration behind the page’s layout and theme.  
+![Original Design](./images/original.png)
+
+### 🔹 Final Output  
+Here’s the **final version I built** from scratch using HTML & CSS.  
+It features a **dark futuristic interface**, interactive **NFT auction cards**, and animated hover effects for a professional web feel.  
+![Demo](./images/demo.gif)
+
+> 🖌️ The design successfully replicates the given reference while adding smooth transitions, clean spacing, and an enhanced visual hierarchy for a modern NFT experience.
 
 
-## 🛠️ Technologies Used  
-- **HTML5** for page structure and content  
-- **CSS3** for styling and visual layout  
-- **Custom Fonts** to replicate the brand-style typography  
-
-## 📖 Learning Outcome  
-By completing this task, I strengthened my **CSS positioning skills**, practiced working with **custom fonts**, and learned to combine **typography and imagery** for a clean, **fashion-style landing page design**.  
+## 🧠 Learning Outcome
+Strengthened skills in **advanced CSS techniques** like `clip-path`, **hover animations**, and **flexbox-based layouts**.  
+Also gained experience in replicating **UI mockups** and improving user interaction through animation and layout optimization.
 
 
 ## 🙌 Acknowledgement  

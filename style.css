@@ -15,6 +15,13 @@ html, body {
     font-family: Arial, Helvetica, sans-serif;
     color: #fff;
 }
+#main i{
+    cursor: pointer;
+}
+
+#main button{
+    cursor: pointer;
+}
 
 #page1{
     background-color: #000000d7;
@@ -47,6 +54,7 @@ html, body {
 
 #nav-center h2{
     font-size: 17px;
+    cursor: pointer;
 }
 
 #nav-center h2:hover {
@@ -60,6 +68,7 @@ html, body {
     justify-content: space-between;
     align-items: center;
     gap: 10px;
+    cursor: pointer;
 }
 
 #nav-right h2{
@@ -187,9 +196,8 @@ html, body {
 
 #page2{
     width: 100%;
-    height: 100vh;
+    min-height: 100vh;
     background-color: rgba(0, 0, 0, 0.867);
-    /* clip-path: polygon(33% 0, 0 0, 0 76%, 45% 76%, 45% 86%, 100% 86%, 100% 85%, 100% 13%, 58% 13%); */
 }
 
 #page2-nav{
@@ -240,4 +248,149 @@ html, body {
     height: 100px;
     width: 50px;
     transform: rotate(12deg);
+}
+
+#page2-hero {
+    width: 100%;
+    display: flex;
+    margin: auto;
+    justify-content: space-between;
+    padding: 0 140px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 80px;
+}
+
+#container1, #container2, #container3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #1b1c1e;
+    border-radius: 20px;
+    border: 2px solid #454545;
+    padding: 20px;
+    width: 320px;
+    transition: all ease-in-out 0.4s;
+}
+
+.card:hover{
+    transform: scale(1.1);   
+}
+
+.card h4:first-child {
+    position: absolute;
+    top: 15%;
+    left: -5%;
+    z-index: 20;
+    background-color: #cafe3f;
+    color: black;
+    padding: 5px;
+    border: 2px solid rgba(128, 128, 128, 0);
+    border-radius: 5px;
+}
+
+.card-top {
+    position: absolute;
+    width: 100%;
+    display: flex;  
+    justify-content: flex-end;
+    top: 6%;
+    right: 6%;
+}
+
+.time h2 {
+    font-size: 18px;
+     color: white;
+}
+
+.time h3 {
+    font-size: 16px;
+    color: #ccc;
+}
+
+.content {
+    width: 100%;  
+    border-radius: 20px;
+    overflow: hidden;
+    clip-path: polygon(0 0, 40% 0%, 60% 13%, 100% 13%, 100% 100%, 50% 100%, 50% 90%, 0% 90%);
+}       
+
+.content img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+}
+
+.left-bottom {
+    position: absolute;
+    bottom: 4%;
+    left: 5%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.left-bottom img {  
+    width: 20px;
+}
+
+.hero-button button {
+    position: relative;
+    margin: 28px 0;
+    background-color: #1b1c1e;
+    color: white;
+    padding: 12px 40px;
+    font-size: 17px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+    transition: all ease-in-out 0.4s;
+}
+
+#container1 .content {
+    background-color: #8c01fa;
+}
+#container2 .content {
+    background-color: #d5fa00;
+}
+#container3 .content {
+    background-color: #f76a07;
+}
+
+#container1 button {
+    box-shadow: 4px 4px #8c01fa;
+}
+
+#container1 .hero-button:hover button{
+    color: black;
+    background-color: #8c01fa;
+    box-shadow: none;
+}
+
+#container2 button {
+    box-shadow: 4px 4px #d5fa00;
+}
+
+#container2 .hero-button:hover button{
+    color: black;
+    background-color: #d5fa00;
+    box-shadow: none;
+}
+
+#container3 button {
+    box-shadow: 4px 4px #f76a07;
+}
+
+#container3 .hero-button:hover button{
+    color: black;
+    background-color: #f76a07;
+    box-shadow: none;
 }
