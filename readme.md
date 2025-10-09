@@ -19,7 +19,7 @@ It highlights trending NFT auctions, sleek card layouts, and a futuristic dark-t
 
 ### 🔹 Original Design Reference  
 This was the **provided mockup** for the challenge — the inspiration behind the page’s layout and theme.  
-![Original Design](./images/original.png)
+<img src="./images/original.png" alt="Original Design" height="300px">
 
 ### 🔹 Final Output  
 Here’s the **final version I built** from scratch using HTML & CSS.  
